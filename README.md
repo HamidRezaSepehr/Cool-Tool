@@ -433,7 +433,7 @@ List of content
 ### Twitter
 [WriteRack] (https://writerack.com)    WriteRack is the best way to Tweetstorm. With WriteRack, you can Tweet more than 140 Characters on Twitter.
 <br/>[Click To Tweet] (http://coschedule.com/click-to-tweet)    Clicktotweet is the best, easiest and simplest way to promote and advertise your blog, website, business and stuff on Twitter. Create fast tweet about this links to ...
-<br/>[SocialRank] (https://socialrank.com)    The easiest way to identify, organize, and manage your followers on Twitter and Instagram.
+<br/>[twtData] (https://twtdata.com/twitter-trends/)    Free archive of past X (Twitter) trending topics by country, city and date, no sign-up. Follower and tweet exports are paid.
 <br/>[Riffle] (http://crowdriff.com/riffle)    Skip the small talk. Get Twitter engagement, interest and activity analytics in real time to make interactions more personal and more meaningful.
 
 ### Instagram
